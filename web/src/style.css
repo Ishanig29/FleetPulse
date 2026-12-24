@@ -1,0 +1,11 @@
+body{margin:0;font-family:system-ui,sans-serif;background:#0b1220;color:#e6edf7}
+.wrap{max-width:1150px;margin:auto;padding:16px}header{display:flex;justify-content:space-between;align-items:center}
+.card{background:#131c2e;border:1px solid #243149;border-radius:14px;padding:16px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.grid strong{display:block;font-size:2rem}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:14px}@media(max-width:750px){.two{grid-template-columns:1fr}}
+.map{height:340px;border-radius:10px;margin-top:8px;color:#111}small{color:#93a4c0}progress{width:100%}
+.login{max-width:320px;margin:15vh auto;display:grid;gap:10px}
+input,button{padding:10px;border-radius:8px;border:1px solid #33415c;font:inherit}button{background:#3b82f6;color:#fff;cursor:pointer}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #243149}
+.pill{padding:2px 8px;border-radius:99px;background:#334155}.pill.delivered{background:#166534}.pill.in_transit{background:#1d4ed8}.pill.failed{background:#991b1b}
+.high,[role=alert]{color:#fca5a5}
